@@ -9,6 +9,7 @@
 | Geburtsdatum               | person                      | birthdate                      |                        |
 | Nachname                   | person                      | surname                        |                        |
 | Vorname                    | person                      | firstname                      |                        |
+| Matrikelnummer             | student                     | registrationnumber             |                        |
 | Staatsangehörigkeit        | person_info                 | country_lid                    |                        |
 | WeitereStaatsangehörigkeit | personinfo                  | second_nationality_country_lid |                        |
 | Art der Promotion          | k_type_of_doctorate         | id                             |                        |
