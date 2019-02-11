@@ -1,7 +1,22 @@
 # Zuordnung Felder HisInOne <-> Stud.IP
 
-| Feldname         | Tabelle HIO       | Feld HIO          | Feldname Stud.IP         |
-|---               |---                |---                |---                       |
-|Hochschule        |study_before       |university_lid     |                          |
-|Semester          |study_before       |first_term_type_id |                          |
-|Jahr              |study_before       |first_term_year    |                          |
+| Feldname                   | Tabelle HIO                 | Feld HIO          | Feldname Stud.IP         |
+|---                         |---                          |---                |---                       |
+|Hochschule                  |study_before                 |university_lid     |                          |
+|Semester                    |study_before                 |first_term_type_id |                          |
+|Jahr                        |study_before                 |first_term_year    |                          |
+| Geschlecht                 | k_gender                    | id                |                          |
+| Staatsangehörigkeit        | country                     | id                |                          |
+| WeitereStaatsangehörigkeit | country                     | id                |                          |
+| Art der Promotion          | k_type_of_doctorate         | id                |                          |
+| ArtRegProm                 | k_doctoral_candidate_status |                   |                          |
+| HochschuleErst             | university                  | id                |                          |
+| StaatHochschuleErst        | country                     | id                |                          |
+| HochschuleAbschlPr         | university                  | id                |                          |
+| StaatAbschlPr              | country                     | id                |                          |
+| Studienform_AbschlPr       | k_form_of_studies           | id                |                          |
+| Abschluss_AbschlPr         | degree                      | id                |                          |
+| Studienfach_AbschlPr       | subject                     | lid               |                          |
+| HZBArt                     | entrance_qualification_type | id                |                          |
+| HZBKreis                   | district                    | lid               |                          |
+| StaatHZB                   | country                     | id                |                          |
