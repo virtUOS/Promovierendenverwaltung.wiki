@@ -9,7 +9,7 @@
 | Geburtsdatum               | person                      | birthdate          |                          |
 | Nachname                   | person                      | surname            |                          |
 | Vorname                    | person                      | firstname          |                          |
-| Staatsangehörigkeit        | country                     | id                 |                          |
+| Staatsangehörigkeit        | person_info                 | country_lid        |                          |
 | WeitereStaatsangehörigkeit | country                     | id                 |                          |
 | Art der Promotion          | k_type_of_doctorate         | id                 |                          |
 | ArtRegProm                 | k_doctoral_candidate_status |                    |                          |
