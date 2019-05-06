@@ -4,7 +4,12 @@
 
 | Feld in Stud.IP                             | Feld in HIO                                     |
 |---                                          |---                                              |
+| hisinone_person_id                          | person.id                                       |
 | geschlecht                                  | person.k_gender_id                              |
+|                                             | person.                                         |
+|                                             | person.                                         |
+|                                             | person.                                         |
+
 
 
 ## Alt
