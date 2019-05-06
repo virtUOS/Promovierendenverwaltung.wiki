@@ -1,5 +1,14 @@
 # Zuordnung Felder HisInOne <-> Stud.IP
 
+## Tabelle _doktorandenverwaltung_ in Stud.IP
+
+| Feld in Stud.IP                             | Feld in HIO                                     |
+|---                                          |---                                              |
+| geschlecht                                  | person.k_gender_id                              |
+
+
+## Alt
+
 | Feldname                   | Tabelle HIO                 | Feld HIO                       | Feldname Stud.IP       |
 |---                         |---                          |---                             |---                     |
 | Hochschule                 | study_before                | university_lid                 |                        |
