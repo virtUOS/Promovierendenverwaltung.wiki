@@ -6,9 +6,23 @@
 |---                                          |---                                              |
 | hisinone_person_id                          | person.id                                       |
 | geschlecht                                  | person.k_gender_id                              |
+| geburtsdatum_tag                            | person.birthdate                                |
+| geburtsdatum_monat                          | person.birthdate                                |
+| geburtsdatum_year                           | person.birthdate                                |
+| nachname                                    | person.surname                                  |
+| vorame                                      | person.firstname                                |
 |                                             | person.                                         |
 |                                             | person.                                         |
 |                                             | person.                                         |
+|                                             | person.                                         |
+|                                             | person.                                         |
+|                                             | person.                                         |
+|                                             | person.                                         |
+|                                             | person.                                         |
+|                                             | person.                                         |
+|                                             | person.                                         |
+|                                             | person.                                         |
+
 
 
 
