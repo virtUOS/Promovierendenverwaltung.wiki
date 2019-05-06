@@ -10,7 +10,7 @@
 | geburtsdatum_monat                          | person.birthdate                                |
 | geburtsdatum_year                           | person.birthdate                                |
 | nachname                                    | person.surname                                  |
-| vorame                                      | person.firstname                                |
+| vorname                                     | person.firstname                                |
 |                                             | person.                                         |
 |                                             | person.                                         |
 |                                             | person.                                         |
